@@ -121,3 +121,4 @@ function addToDeck(wordId) {
 ';
 
 include ROOT_PATH . '/app/Views/layouts/app.php';
+?>
